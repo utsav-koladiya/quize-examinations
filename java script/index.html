@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Awesome Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div id="startScreen">
+        <h2>Welcome to Quiz</h2>
+        <p>You have 15 seconds per question.</p>
+        <button class="btn" id="startBtn">Start Quiz</button>
+    </div>
+
+    
+    <div id="quizScreen" class="hidden">
+        <div class="header">
+            <span id="questionCount"></span>
+            <span class="timer">
+                Time Left: <span id="time">15</span>s
+            </span>
+        </div>
+
+        <h3 id="questionText"></h3>
+        <div id="options"></div>
+
+        <button class="btn hidden" id="nextBtn">Next</button>
+    </div>
+
+    
+    <div id="resultScreen" class="hidden">
+        <h2>Quiz Completed!</h2>
+        <p id="scoreText"></p>
+        <button class="btn" id="restartBtn">Restart Quiz</button>
+    </div>
+    <div id ="errorScreen">
+        
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
